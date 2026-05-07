@@ -1,0 +1,29 @@
+[
+  {"id": "CL-L1-01", "intitule": "Algorithmique & Structures de données", "volume_hebdo": 4, "promotion": "L1", "option": null, "type": "tronc_commun"},
+  {"id": "CL-L1-02", "intitule": "Mathématiques Discrètes", "volume_hebdo": 4, "promotion": "L1", "option": null, "type": "tronc_commun"},
+  {"id": "CL-L1-03", "intitule": "Circuits Logiques", "volume_hebdo": 4, "promotion": "L1", "option": null, "type": "tronc_commun"},
+  {"id": "CL-L1-04", "intitule": "Introduction à la Programmation", "volume_hebdo": 4, "promotion": "L1", "option": null, "type": "tronc_commun"},
+  {"id": "CL-L1-05", "intitule": "Freedom", "volume_hebdo": 2, "promotion": "L1", "option": null, "type": "tronc_commun"},
+
+  {"id": "CL-L2-01", "intitule": "Réseaux Informatiques", "volume_hebdo": 4, "promotion": "L2", "option": null, "type": "tronc_commun"},
+  {"id": "CL-L2-02", "intitule": "Systèmes d'Exploitation", "volume_hebdo": 4, "promotion": "L2", "option": null, "type": "tronc_commun"},
+  {"id": "CL-L2-03", "intitule": "Bases de Données", "volume_hebdo": 4, "promotion": "L2", "option": null, "type": "tronc_commun"},
+  {"id": "CL-L2-04", "intitule": "Programmation Web", "volume_hebdo": 4, "promotion": "L2", "option": null, "type": "tronc_commun"},
+  {"id": "CL-L2-05", "intitule": "Freedom", "volume_hebdo": 2, "promotion": "L2", "option": null, "type": "tronc_commun"},
+
+  {"id": "CL-L3-01", "intitule": "Architecture des Systèmes", "volume_hebdo": 4, "promotion": "L3", "option": null, "type": "tronc_commun"},
+  {"id": "CL-L3-02", "intitule": "Génie Logiciel", "volume_hebdo": 4, "promotion": "L3", "option": null, "type": "tronc_commun"},
+  {"id": "CL-L3-03", "intitule": "Freedom", "volume_hebdo": 2, "promotion": "L3", "option": null, "type": "tronc_commun"},
+  {"id": "OPT-L3-SEC-01", "intitule": "Cryptographie & Sécurité", "volume_hebdo": 4, "promotion": "L3", "option": "OPT-L3-SEC", "type": "option"},
+  {"id": "OPT-L3-LOG-01", "intitule": "Conception Orientée Objet", "volume_hebdo": 4, "promotion": "L3", "option": "OPT-L3-LOG", "type": "option"},
+  {"id": "OPT-L3-DATA-01", "intitule": "Statistiques & Machine Learning", "volume_hebdo": 4, "promotion": "L3", "option": "OPT-L3-DATA", "type": "option"},
+  {"id": "OPT-L3-ROB-01", "intitule": "Introduction à la Robotique", "volume_hebdo": 4, "promotion": "L3", "option": "OPT-L3-ROB", "type": "option"},
+
+  {"id": "CL-L4-01", "intitule": "Gestion de Projet IT", "volume_hebdo": 4, "promotion": "L4", "option": null, "type": "tronc_commun"},
+  {"id": "CL-L4-02", "intitule": "Éthique & Droit Numérique", "volume_hebdo": 2, "promotion": "L4", "option": null, "type": "tronc_commun"},
+  {"id": "CL-L4-03", "intitule": "Freedom", "volume_hebdo": 2, "promotion": "L4", "option": null, "type": "tronc_commun"},
+  {"id": "OPT-L4-SEC-01", "intitule": "Sécurité des Réseaux Avancée", "volume_hebdo": 4, "promotion": "L4", "option": "OPT-L4-SEC", "type": "option"},
+  {"id": "OPT-L4-LOG-01", "intitule": "Développement Logiciel Avancé", "volume_hebdo": 4, "promotion": "L4", "option": "OPT-L4-LOG", "type": "option"},
+  {"id": "OPT-L4-DATA-01", "intitule": "Big Data & Analytics", "volume_hebdo": 4, "promotion": "L4", "option": "OPT-L4-DATA", "type": "option"},
+  {"id": "OPT-L4-EMB-01", "intitule": "Systèmes Embarqués Avancés", "volume_hebdo": 4, "promotion": "L4", "option": "OPT-L4-EMB", "type": "option"}
+]

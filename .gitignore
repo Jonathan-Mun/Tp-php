@@ -1,0 +1,26 @@
+# Fichiers générés
+planning.json
+planning.txt
+rapport_occupation.txt
+
+# Logs
+/logs/
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.bak
+
+# Dossiers
+node_modules/
+.git/

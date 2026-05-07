@@ -1,0 +1,10 @@
+[
+  {"id": "OPT-L3-SEC", "libelle": "Sécurité Informatique", "promotion_parente": "L3", "effectif": 20},
+  {"id": "OPT-L3-LOG", "libelle": "Ingénierie Logicielle", "promotion_parente": "L3", "effectif": 25},
+  {"id": "OPT-L3-DATA", "libelle": "Data Sciences", "promotion_parente": "L3", "effectif": 18},
+  {"id": "OPT-L3-ROB", "libelle": "Robotique", "promotion_parente": "L3", "effectif": 12},
+  {"id": "OPT-L4-SEC", "libelle": "Sécurité Informatique", "promotion_parente": "L4", "effectif": 15},
+  {"id": "OPT-L4-LOG", "libelle": "Ingénierie Logicielle", "promotion_parente": "L4", "effectif": 18},
+  {"id": "OPT-L4-DATA", "libelle": "Data Sciences", "promotion_parente": "L4", "effectif": 14},
+  {"id": "OPT-L4-EMB", "libelle": "Systèmes Embarqués", "promotion_parente": "L4", "effectif": 8}
+]
